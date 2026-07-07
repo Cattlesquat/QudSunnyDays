@@ -1,0 +1,20 @@
+{
+  "id": "sunnydays",
+  "title": "{{blaze|Sunny}} {{sun|Days}}",
+  "author": "{{ubernostrum|Cattlesquat}}",
+  "description": "When Waiting Until Morning, waits until the sun is fully up enough to see all the way across the zone (about 80 turns later than the baseline version). (Presently requires lang-experimental branch to work)",
+  "tags": "Lang,Experimental,Lang-Experimental,Item,UX,Cosmetic",
+  "version": "1.0.0",
+  "previewImage": "preview.png",
+
+  "Directories": [
+    {
+      "Path": "/SunnyDays/",
+      "Build": ">=2.0.212.26"
+    },
+    {
+      "Path": "/OldVersions/",
+      "Build": "<2.0.212.26"
+    }
+    ]
+}
