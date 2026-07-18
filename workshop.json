@@ -1,0 +1,8 @@
+{
+  "WorkshopId": 3765596456,
+  "Title": "Sunny Days! When you \"wait until morning\" the sun will be ALL the way up!",
+  "Description": "When I was exploring the salt desert and always wanted to be able to see all the way across the zone, it irritated me that waiting \"until morning\" didn't wait until the sun was all the way up so I could see all the way across the zone.\r\n\r\nSO now we have this absolutely amazing mod, which adjusts the timing of the wait-until-morning option to wait an extra 80 turns, meaning the sun is all the way up and READY FOR EXPLORING!\r\n\r\nNOTE - this mod presently requires the \"lang-experimental\" branch of Caves of Qud. Eventually when that branch ships to beta it will start working there too, etc. If you want to try the lang-experimental branch, you go to the Caves of Qud page in your Steam library, click the gear icon for \"Manage\", then click \"Properties...\" and then click on the \"Game Versions and Betas\" tab on the left and you can select \"lang-experimental\". But remember, it's \"experimental\" for a reason hohohohoho...\r\n\r\nMorning icon by Flaticon.com\r\n\r\nSource code: https://github.com/Cattlesquat/QudSunnyDays",
+  "Tags": "lang, lang-experimental, experimental, UX, UI",
+  "Visibility": "2",
+  "ImagePath": "preview.png"
+}
